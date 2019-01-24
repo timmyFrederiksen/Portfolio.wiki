@@ -13,3 +13,4 @@ Social Media - Provides links to the social media accounts of important school p
 Feedback - Let us know what you think! Rate the app and give us suggestions to fit any needs.
 
 Brought to you by the iOS Development class at Eden Prairie High School.
+
