@@ -14,4 +14,4 @@ Feedback - Let us know what you think! Rate the app and give us suggestions to f
 
 Brought to you by the iOS Development class at Eden Prairie High School.
 
-Link: https://github.com/timmyFrederiksen/Portfolio.wiki.git
+Link: https://github.com/timmyFrederiksen/Portfolio/tree/master/EagleNation-master-2
